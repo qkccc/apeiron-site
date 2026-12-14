@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:15:00+09:00",
+  "generated_at": "2026-12-15T05:15:05+09:00",
   "meta": {
     "class_order": [
       "エルフ",
@@ -25,26 +25,26 @@
   },
   "windows": {
     "3d": {
-      "total_games": 19,
-      "wins": 11,
-      "losses": 8,
-      "win_rate": 57.9,
+      "total_games": 15,
+      "wins": 8,
+      "losses": 7,
+      "win_rate": 53.3,
       "recorder_count": 1,
       "range": {
-        "start": "2026-12-12T05:00:00+09:00",
-        "end": "2026-12-15T05:00:00+09:00"
+        "start": "2026-12-13T05:00:00+09:00",
+        "end": "2026-12-16T05:00:00+09:00"
       },
       "detail_suppressed": true
     },
     "7d": {
-      "total_games": 67,
-      "wins": 41,
-      "losses": 26,
-      "win_rate": 61.2,
+      "total_games": 46,
+      "wins": 28,
+      "losses": 18,
+      "win_rate": 60.9,
       "recorder_count": 2,
       "range": {
-        "start": "2026-12-08T05:00:00+09:00",
-        "end": "2026-12-15T05:00:00+09:00"
+        "start": "2026-12-09T05:00:00+09:00",
+        "end": "2026-12-16T05:00:00+09:00"
       },
       "detail_suppressed": true
     },
@@ -394,7 +394,7 @@
       "archetype_meta": [],
       "range": {
         "start": "2026-11-26T17:00:00+09:00",
-        "end": "2026-12-15T05:00:00+09:00"
+        "end": "2026-12-16T05:00:00+09:00"
       },
       "detail_suppressed": false
     },
@@ -788,20 +788,12 @@
       ],
       "range": {
         "start": null,
-        "end": "2026-12-15T05:00:00+09:00"
+        "end": "2026-12-16T05:00:00+09:00"
       },
       "detail_suppressed": false
     }
   },
   "daily": [
-    {
-      "date": "2026-11-15",
-      "games": 57,
-      "wins": 39,
-      "win_rate": 68.4,
-      "recorder_count": 4,
-      "detail_suppressed": false
-    },
     {
       "date": "2026-11-16",
       "games": null,
@@ -1028,6 +1020,14 @@
     },
     {
       "date": "2026-12-14",
+      "games": 0,
+      "wins": 0,
+      "win_rate": null,
+      "recorder_count": 0,
+      "detail_suppressed": false
+    },
+    {
+      "date": "2026-12-15",
       "games": 0,
       "wins": 0,
       "win_rate": null,
