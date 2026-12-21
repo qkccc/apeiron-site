@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:15:00+09:00",
+  "generated_at": "2026-12-22T05:15:00+09:00",
   "meta": {
     "class_order": [
       "エルフ",
@@ -17,7 +17,7 @@
       "season",
       "all"
     ],
-    "total_records": 16636,
+    "total_records": 16641,
     "season_start": "2026-11-26",
     "season_start_is_default": false,
     "min_recorders_for_detail": 3,
@@ -25,14 +25,14 @@
   },
   "windows": {
     "3d": {
-      "total_games": 31,
-      "wins": 20,
-      "losses": 11,
-      "win_rate": 64.5,
+      "total_games": 11,
+      "wins": 8,
+      "losses": 3,
+      "win_rate": 72.7,
       "recorder_count": 1,
       "range": {
-        "start": "2026-12-19T05:00:00+09:00",
-        "end": "2026-12-22T05:00:00+09:00"
+        "start": "2026-12-20T05:00:00+09:00",
+        "end": "2026-12-23T05:00:00+09:00"
       },
       "detail_suppressed": true
     },
@@ -43,16 +43,16 @@
       "win_rate": 66.7,
       "recorder_count": 1,
       "range": {
-        "start": "2026-12-15T05:00:00+09:00",
-        "end": "2026-12-22T05:00:00+09:00"
+        "start": "2026-12-16T05:00:00+09:00",
+        "end": "2026-12-23T05:00:00+09:00"
       },
       "detail_suppressed": true
     },
     "season": {
-      "total_games": 699,
-      "wins": 437,
-      "losses": 262,
-      "win_rate": 62.5,
+      "total_games": 704,
+      "wins": 441,
+      "losses": 263,
+      "win_rate": 62.6,
       "recorder_count": 6,
       "by_turn": {},
       "by_class": [
@@ -61,7 +61,7 @@
           "games": 153,
           "wins": 86,
           "win_rate": 56.2,
-          "usage_rate": 21.9
+          "usage_rate": 21.7
         },
         {
           "class": "ロイヤル",
@@ -75,7 +75,7 @@
           "games": 243,
           "wins": 155,
           "win_rate": 63.8,
-          "usage_rate": 34.8
+          "usage_rate": 34.5
         },
         {
           "class": "ドラゴン",
@@ -86,10 +86,10 @@
         },
         {
           "class": "ナイトメア",
-          "games": 128,
-          "wins": 85,
-          "win_rate": 66.4,
-          "usage_rate": 18.3
+          "games": 133,
+          "wins": 89,
+          "win_rate": 66.9,
+          "usage_rate": 18.9
         },
         {
           "class": "ビショップ",
@@ -103,27 +103,27 @@
           "games": 41,
           "wins": 29,
           "win_rate": 70.7,
-          "usage_rate": 5.9
+          "usage_rate": 5.8
         }
       ],
       "vs_class": [
         {
           "class": "エルフ",
-          "games": 101,
-          "wins": 65,
+          "games": 104,
+          "wins": 67,
           "win_rate": 64.4
         },
         {
           "class": "ロイヤル",
-          "games": 60,
-          "wins": 39,
-          "win_rate": 65.0
+          "games": 61,
+          "wins": 40,
+          "win_rate": 65.6
         },
         {
           "class": "ウィッチ",
-          "games": 174,
-          "wins": 108,
-          "win_rate": 62.1
+          "games": 175,
+          "wins": 109,
+          "win_rate": 62.3
         },
         {
           "class": "ドラゴン",
@@ -296,19 +296,19 @@
         },
         "ナイトメア": {
           "エルフ": {
-            "games": 18,
-            "wins": 12,
+            "games": 21,
+            "wins": 14,
             "win_rate": 66.7
           },
           "ロイヤル": {
-            "games": 9,
-            "wins": 8,
-            "win_rate": 88.9
+            "games": 10,
+            "wins": 9,
+            "win_rate": 90.0
           },
           "ウィッチ": {
-            "games": 33,
-            "wins": 21,
-            "win_rate": 63.6
+            "games": 34,
+            "wins": 22,
+            "win_rate": 64.7
           },
           "ドラゴン": {
             "games": 31,
@@ -404,14 +404,14 @@
       "archetype_meta": [],
       "range": {
         "start": "2026-11-26T17:00:00+09:00",
-        "end": "2026-12-22T05:00:00+09:00"
+        "end": "2026-12-23T05:00:00+09:00"
       },
       "detail_suppressed": false
     },
     "all": {
-      "total_games": 16635,
-      "wins": 9565,
-      "losses": 7070,
+      "total_games": 16640,
+      "wins": 9569,
+      "losses": 7071,
       "win_rate": 57.5,
       "recorder_count": 28,
       "by_turn": {
@@ -457,9 +457,9 @@
         },
         {
           "class": "ナイトメア",
-          "games": 1964,
-          "wins": 1151,
-          "win_rate": 58.6,
+          "games": 1969,
+          "wins": 1155,
+          "win_rate": 58.7,
           "usage_rate": 11.8
         },
         {
@@ -474,26 +474,26 @@
           "games": 2088,
           "wins": 1185,
           "win_rate": 56.8,
-          "usage_rate": 12.6
+          "usage_rate": 12.5
         }
       ],
       "vs_class": [
         {
           "class": "エルフ",
-          "games": 2001,
-          "wins": 1120,
+          "games": 2004,
+          "wins": 1122,
           "win_rate": 56.0
         },
         {
           "class": "ロイヤル",
-          "games": 2677,
-          "wins": 1511,
-          "win_rate": 56.4
+          "games": 2678,
+          "wins": 1512,
+          "win_rate": 56.5
         },
         {
           "class": "ウィッチ",
-          "games": 2633,
-          "wins": 1537,
+          "games": 2634,
+          "wins": 1538,
           "win_rate": 58.4
         },
         {
@@ -672,19 +672,19 @@
         },
         "ナイトメア": {
           "エルフ": {
-            "games": 217,
-            "wins": 136,
+            "games": 220,
+            "wins": 138,
             "win_rate": 62.7
           },
           "ロイヤル": {
-            "games": 298,
-            "wins": 178,
-            "win_rate": 59.7
+            "games": 299,
+            "wins": 179,
+            "win_rate": 59.9
           },
           "ウィッチ": {
-            "games": 342,
-            "wins": 222,
-            "win_rate": 64.9
+            "games": 343,
+            "wins": 223,
+            "win_rate": 65.0
           },
           "ドラゴン": {
             "games": 299,
@@ -798,20 +798,12 @@
       ],
       "range": {
         "start": null,
-        "end": "2026-12-22T05:00:00+09:00"
+        "end": "2026-12-23T05:00:00+09:00"
       },
       "detail_suppressed": false
     }
   },
   "daily": [
-    {
-      "date": "2026-11-22",
-      "games": null,
-      "wins": null,
-      "win_rate": null,
-      "recorder_count": 2,
-      "detail_suppressed": true
-    },
     {
       "date": "2026-11-23",
       "games": null,
@@ -1038,6 +1030,14 @@
     },
     {
       "date": "2026-12-21",
+      "games": null,
+      "wins": null,
+      "win_rate": null,
+      "recorder_count": 1,
+      "detail_suppressed": true
+    },
+    {
+      "date": "2026-12-22",
       "games": 0,
       "wins": 0,
       "win_rate": null,
