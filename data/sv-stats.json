@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:15:00+09:00",
+  "generated_at": "2026-12-29T05:15:00+09:00",
   "meta": {
     "class_order": [
       "エルフ",
@@ -17,7 +17,7 @@
       "season",
       "all"
     ],
-    "total_records": 16888,
+    "total_records": 16998,
     "season_start": "2026-12-24",
     "season_start_is_default": false,
     "min_recorders_for_detail": 3,
@@ -25,11 +25,11 @@
   },
   "windows": {
     "3d": {
-      "total_games": 85,
-      "wins": 51,
-      "losses": 34,
-      "win_rate": 60.0,
-      "recorder_count": 5,
+      "total_games": 109,
+      "wins": 64,
+      "losses": 45,
+      "win_rate": 58.7,
+      "recorder_count": 7,
       "by_turn": {},
       "by_class": [
         {
@@ -48,110 +48,110 @@
         },
         {
           "class": "ウィッチ",
-          "games": 0,
-          "wins": 0,
-          "win_rate": null,
-          "usage_rate": 0.0
+          "games": 9,
+          "wins": 6,
+          "win_rate": 66.7,
+          "usage_rate": 8.3
         },
         {
           "class": "ドラゴン",
-          "games": 30,
-          "wins": 18,
-          "win_rate": 60.0,
-          "usage_rate": 35.3
+          "games": 59,
+          "wins": 31,
+          "win_rate": 52.5,
+          "usage_rate": 54.1
         },
         {
           "class": "ナイトメア",
-          "games": 3,
-          "wins": 2,
-          "win_rate": 66.7,
-          "usage_rate": 3.5
+          "games": 10,
+          "wins": 7,
+          "win_rate": 70.0,
+          "usage_rate": 9.2
         },
         {
           "class": "ビショップ",
-          "games": 40,
-          "wins": 22,
-          "win_rate": 55.0,
-          "usage_rate": 47.1
+          "games": 16,
+          "wins": 9,
+          "win_rate": 56.2,
+          "usage_rate": 14.7
         },
         {
           "class": "ネメシス",
-          "games": 12,
-          "wins": 9,
-          "win_rate": 75.0,
-          "usage_rate": 14.1
+          "games": 15,
+          "wins": 11,
+          "win_rate": 73.3,
+          "usage_rate": 13.8
         }
       ],
       "vs_class": [
         {
           "class": "エルフ",
-          "games": 5,
+          "games": 7,
           "wins": 4,
-          "win_rate": 80.0
+          "win_rate": 57.1
         },
         {
           "class": "ロイヤル",
-          "games": 18,
-          "wins": 13,
-          "win_rate": 72.2
+          "games": 21,
+          "wins": 16,
+          "win_rate": 76.2
         },
         {
           "class": "ウィッチ",
-          "games": 19,
-          "wins": 10,
-          "win_rate": 52.6
+          "games": 27,
+          "wins": 13,
+          "win_rate": 48.1
         },
         {
           "class": "ドラゴン",
-          "games": 10,
-          "wins": 6,
-          "win_rate": 60.0
+          "games": 12,
+          "wins": 10,
+          "win_rate": 83.3
         },
         {
           "class": "ナイトメア",
-          "games": 13,
-          "wins": 7,
-          "win_rate": 53.8
+          "games": 18,
+          "wins": 8,
+          "win_rate": 44.4
         },
         {
           "class": "ビショップ",
-          "games": 6,
-          "wins": 3,
-          "win_rate": 50.0
+          "games": 5,
+          "wins": 2,
+          "win_rate": 40.0
         },
         {
           "class": "ネメシス",
-          "games": 14,
-          "wins": 8,
-          "win_rate": 57.1
+          "games": 19,
+          "wins": 11,
+          "win_rate": 57.9
         }
       ],
       "matchup": {
-        "ドラゴン": {
+        "ウィッチ": {
           "エルフ": {
             "games": 1,
             "wins": 1,
             "win_rate": 100.0
           },
           "ロイヤル": {
-            "games": 6,
-            "wins": 4,
-            "win_rate": 66.7
+            "games": 1,
+            "wins": 1,
+            "win_rate": 100.0
           },
           "ウィッチ": {
-            "games": 8,
-            "wins": 3,
-            "win_rate": 37.5
+            "games": 2,
+            "wins": 0,
+            "win_rate": 0.0
           },
           "ドラゴン": {
-            "games": 6,
-            "wins": 5,
-            "win_rate": 83.3
+            "games": 1,
+            "wins": 1,
+            "win_rate": 100.0
           },
           "ナイトメア": {
-            "games": 7,
-            "wins": 3,
-            "win_rate": 42.9
+            "games": 2,
+            "wins": 1,
+            "win_rate": 50.0
           },
           "ネメシス": {
             "games": 2,
@@ -159,43 +159,85 @@
             "win_rate": 100.0
           }
         },
-        "ナイトメア": {
+        "ドラゴン": {
+          "エルフ": {
+            "games": 4,
+            "wins": 1,
+            "win_rate": 25.0
+          },
           "ロイヤル": {
-            "games": 1,
-            "wins": 0,
-            "win_rate": 0.0
+            "games": 9,
+            "wins": 5,
+            "win_rate": 55.6
           },
           "ウィッチ": {
+            "games": 14,
+            "wins": 6,
+            "win_rate": 42.9
+          },
+          "ドラゴン": {
+            "games": 7,
+            "wins": 6,
+            "win_rate": 85.7
+          },
+          "ナイトメア": {
+            "games": 10,
+            "wins": 6,
+            "win_rate": 60.0
+          },
+          "ビショップ": {
+            "games": 2,
+            "wins": 1,
+            "win_rate": 50.0
+          },
+          "ネメシス": {
+            "games": 13,
+            "wins": 6,
+            "win_rate": 46.2
+          }
+        },
+        "ナイトメア": {
+          "ロイヤル": {
+            "games": 3,
+            "wins": 3,
+            "win_rate": 100.0
+          },
+          "ウィッチ": {
+            "games": 3,
+            "wins": 1,
+            "win_rate": 33.3
+          },
+          "ドラゴン": {
             "games": 1,
             "wins": 1,
             "win_rate": 100.0
           },
           "ナイトメア": {
+            "games": 2,
+            "wins": 1,
+            "win_rate": 50.0
+          },
+          "ネメシス": {
             "games": 1,
             "wins": 1,
             "win_rate": 100.0
           }
         },
         "ビショップ": {
-          "エルフ": {
-            "games": 2,
-            "wins": 1,
-            "win_rate": 50.0
-          },
           "ロイヤル": {
-            "games": 9,
-            "wins": 7,
-            "win_rate": 77.8
+            "games": 4,
+            "wins": 3,
+            "win_rate": 75.0
           },
           "ウィッチ": {
-            "games": 9,
-            "wins": 6,
-            "win_rate": 66.7
+            "games": 4,
+            "wins": 3,
+            "win_rate": 75.0
           },
           "ドラゴン": {
-            "games": 4,
+            "games": 1,
             "wins": 1,
-            "win_rate": 25.0
+            "win_rate": 100.0
           },
           "ナイトメア": {
             "games": 2,
@@ -203,14 +245,14 @@
             "win_rate": 0.0
           },
           "ビショップ": {
-            "games": 5,
-            "wins": 2,
-            "win_rate": 40.0
+            "games": 3,
+            "wins": 1,
+            "win_rate": 33.3
           },
           "ネメシス": {
-            "games": 9,
-            "wins": 5,
-            "win_rate": 55.6
+            "games": 2,
+            "wins": 1,
+            "win_rate": 50.0
           }
         },
         "ネメシス": {
@@ -220,45 +262,45 @@
             "win_rate": 100.0
           },
           "ロイヤル": {
-            "games": 2,
-            "wins": 2,
+            "games": 4,
+            "wins": 4,
             "win_rate": 100.0
           },
           "ウィッチ": {
-            "games": 1,
+            "games": 4,
+            "wins": 3,
+            "win_rate": 75.0
+          },
+          "ドラゴン": {
+            "games": 2,
+            "wins": 1,
+            "win_rate": 50.0
+          },
+          "ナイトメア": {
+            "games": 2,
             "wins": 0,
             "win_rate": 0.0
           },
-          "ナイトメア": {
-            "games": 3,
-            "wins": 3,
-            "win_rate": 100.0
-          },
-          "ビショップ": {
+          "ネメシス": {
             "games": 1,
             "wins": 1,
             "win_rate": 100.0
-          },
-          "ネメシス": {
-            "games": 3,
-            "wins": 1,
-            "win_rate": 33.3
           }
         }
       },
       "archetype_meta": [],
       "range": {
-        "start": "2026-12-26T05:00:00+09:00",
-        "end": "2026-12-29T05:00:00+09:00"
+        "start": "2026-12-27T05:00:00+09:00",
+        "end": "2026-12-30T05:00:00+09:00"
       },
       "detail_suppressed": false
     },
     "7d": {
-      "total_games": 242,
-      "wins": 150,
-      "losses": 92,
-      "win_rate": 62.0,
-      "recorder_count": 6,
+      "total_games": 341,
+      "wins": 204,
+      "losses": 137,
+      "win_rate": 59.8,
+      "recorder_count": 7,
       "by_turn": {},
       "by_class": [
         {
@@ -273,74 +315,392 @@
           "games": 6,
           "wins": 1,
           "win_rate": 16.7,
-          "usage_rate": 2.5
+          "usage_rate": 1.8
         },
         {
           "class": "ウィッチ",
           "games": 38,
-          "wins": 26,
-          "win_rate": 68.4,
-          "usage_rate": 15.7
+          "wins": 23,
+          "win_rate": 60.5,
+          "usage_rate": 11.1
         },
         {
           "class": "ドラゴン",
-          "games": 77,
-          "wins": 42,
-          "win_rate": 54.5,
-          "usage_rate": 31.8
+          "games": 136,
+          "wins": 73,
+          "win_rate": 53.7,
+          "usage_rate": 39.9
         },
         {
           "class": "ナイトメア",
-          "games": 41,
-          "wins": 31,
-          "win_rate": 75.6,
-          "usage_rate": 16.9
+          "games": 51,
+          "wins": 38,
+          "win_rate": 74.5,
+          "usage_rate": 15.0
         },
         {
           "class": "ビショップ",
-          "games": 44,
-          "wins": 25,
-          "win_rate": 56.8,
-          "usage_rate": 18.2
+          "games": 56,
+          "wins": 31,
+          "win_rate": 55.4,
+          "usage_rate": 16.4
         },
         {
           "class": "ネメシス",
-          "games": 36,
-          "wins": 25,
-          "win_rate": 69.4,
-          "usage_rate": 14.9
+          "games": 54,
+          "wins": 38,
+          "win_rate": 70.4,
+          "usage_rate": 15.8
         }
       ],
       "vs_class": [
         {
           "class": "エルフ",
-          "games": 23,
-          "wins": 13,
-          "win_rate": 56.5
+          "games": 28,
+          "wins": 14,
+          "win_rate": 50.0
         },
         {
           "class": "ロイヤル",
-          "games": 53,
-          "wins": 34,
-          "win_rate": 64.2
+          "games": 71,
+          "wins": 48,
+          "win_rate": 67.6
         },
         {
           "class": "ウィッチ",
-          "games": 37,
-          "wins": 19,
-          "win_rate": 51.4
+          "games": 63,
+          "wins": 31,
+          "win_rate": 49.2
         },
         {
           "class": "ドラゴン",
-          "games": 30,
-          "wins": 23,
-          "win_rate": 76.7
+          "games": 40,
+          "wins": 32,
+          "win_rate": 80.0
         },
         {
           "class": "ナイトメア",
-          "games": 40,
+          "games": 56,
+          "wins": 33,
+          "win_rate": 58.9
+        },
+        {
+          "class": "ビショップ",
+          "games": 22,
+          "wins": 12,
+          "win_rate": 54.5
+        },
+        {
+          "class": "ネメシス",
+          "games": 61,
+          "wins": 34,
+          "win_rate": 55.7
+        }
+      ],
+      "matchup": {
+        "ロイヤル": {
+          "ロイヤル": {
+            "games": 2,
+            "wins": 1,
+            "win_rate": 50.0
+          },
+          "ドラゴン": {
+            "games": 1,
+            "wins": 0,
+            "win_rate": 0.0
+          },
+          "ナイトメア": {
+            "games": 1,
+            "wins": 0,
+            "win_rate": 0.0
+          },
+          "ネメシス": {
+            "games": 2,
+            "wins": 0,
+            "win_rate": 0.0
+          }
+        },
+        "ウィッチ": {
+          "エルフ": {
+            "games": 3,
+            "wins": 2,
+            "win_rate": 66.7
+          },
+          "ロイヤル": {
+            "games": 7,
+            "wins": 5,
+            "win_rate": 71.4
+          },
+          "ウィッチ": {
+            "games": 6,
+            "wins": 3,
+            "win_rate": 50.0
+          },
+          "ドラゴン": {
+            "games": 5,
+            "wins": 5,
+            "win_rate": 100.0
+          },
+          "ナイトメア": {
+            "games": 5,
+            "wins": 3,
+            "win_rate": 60.0
+          },
+          "ビショップ": {
+            "games": 2,
+            "wins": 1,
+            "win_rate": 50.0
+          },
+          "ネメシス": {
+            "games": 10,
+            "wins": 4,
+            "win_rate": 40.0
+          }
+        },
+        "ドラゴン": {
+          "エルフ": {
+            "games": 15,
+            "wins": 3,
+            "win_rate": 20.0
+          },
+          "ロイヤル": {
+            "games": 30,
+            "wins": 18,
+            "win_rate": 60.0
+          },
+          "ウィッチ": {
+            "games": 26,
+            "wins": 11,
+            "win_rate": 42.3
+          },
+          "ドラゴン": {
+            "games": 17,
+            "wins": 14,
+            "win_rate": 82.4
+          },
+          "ナイトメア": {
+            "games": 22,
+            "wins": 13,
+            "win_rate": 59.1
+          },
+          "ビショップ": {
+            "games": 5,
+            "wins": 2,
+            "win_rate": 40.0
+          },
+          "ネメシス": {
+            "games": 21,
+            "wins": 12,
+            "win_rate": 57.1
+          }
+        },
+        "ナイトメア": {
+          "エルフ": {
+            "games": 3,
+            "wins": 3,
+            "win_rate": 100.0
+          },
+          "ロイヤル": {
+            "games": 9,
+            "wins": 6,
+            "win_rate": 66.7
+          },
+          "ウィッチ": {
+            "games": 9,
+            "wins": 3,
+            "win_rate": 33.3
+          },
+          "ドラゴン": {
+            "games": 7,
+            "wins": 7,
+            "win_rate": 100.0
+          },
+          "ナイトメア": {
+            "games": 9,
+            "wins": 7,
+            "win_rate": 77.8
+          },
+          "ビショップ": {
+            "games": 5,
+            "wins": 4,
+            "win_rate": 80.0
+          },
+          "ネメシス": {
+            "games": 9,
+            "wins": 8,
+            "win_rate": 88.9
+          }
+        },
+        "ビショップ": {
+          "エルフ": {
+            "games": 3,
+            "wins": 2,
+            "win_rate": 66.7
+          },
+          "ロイヤル": {
+            "games": 12,
+            "wins": 9,
+            "win_rate": 75.0
+          },
+          "ウィッチ": {
+            "games": 12,
+            "wins": 7,
+            "win_rate": 58.3
+          },
+          "ドラゴン": {
+            "games": 6,
+            "wins": 3,
+            "win_rate": 50.0
+          },
+          "ナイトメア": {
+            "games": 5,
+            "wins": 1,
+            "win_rate": 20.0
+          },
+          "ビショップ": {
+            "games": 7,
+            "wins": 3,
+            "win_rate": 42.9
+          },
+          "ネメシス": {
+            "games": 11,
+            "wins": 6,
+            "win_rate": 54.5
+          }
+        },
+        "ネメシス": {
+          "エルフ": {
+            "games": 4,
+            "wins": 4,
+            "win_rate": 100.0
+          },
+          "ロイヤル": {
+            "games": 11,
+            "wins": 9,
+            "win_rate": 81.8
+          },
+          "ウィッチ": {
+            "games": 10,
+            "wins": 7,
+            "win_rate": 70.0
+          },
+          "ドラゴン": {
+            "games": 4,
+            "wins": 3,
+            "win_rate": 75.0
+          },
+          "ナイトメア": {
+            "games": 14,
+            "wins": 9,
+            "win_rate": 64.3
+          },
+          "ビショップ": {
+            "games": 3,
+            "wins": 2,
+            "win_rate": 66.7
+          },
+          "ネメシス": {
+            "games": 8,
+            "wins": 4,
+            "win_rate": 50.0
+          }
+        }
+      },
+      "archetype_meta": [],
+      "range": {
+        "start": "2026-12-23T05:00:00+09:00",
+        "end": "2026-12-30T05:00:00+09:00"
+      },
+      "detail_suppressed": false
+    },
+    "season": {
+      "total_games": 291,
+      "wins": 175,
+      "losses": 116,
+      "win_rate": 60.1,
+      "recorder_count": 7,
+      "by_turn": {},
+      "by_class": [
+        {
+          "class": "エルフ",
+          "games": 0,
+          "wins": 0,
+          "win_rate": null,
+          "usage_rate": 0.0
+        },
+        {
+          "class": "ロイヤル",
+          "games": 6,
+          "wins": 1,
+          "win_rate": 16.7,
+          "usage_rate": 2.1
+        },
+        {
+          "class": "ウィッチ",
+          "games": 29,
+          "wins": 16,
+          "win_rate": 55.2,
+          "usage_rate": 10.0
+        },
+        {
+          "class": "ドラゴン",
+          "games": 106,
+          "wins": 60,
+          "win_rate": 56.6,
+          "usage_rate": 36.4
+        },
+        {
+          "class": "ナイトメア",
+          "games": 44,
+          "wins": 32,
+          "win_rate": 72.7,
+          "usage_rate": 15.1
+        },
+        {
+          "class": "ビショップ",
+          "games": 52,
+          "wins": 28,
+          "win_rate": 53.8,
+          "usage_rate": 17.9
+        },
+        {
+          "class": "ネメシス",
+          "games": 54,
+          "wins": 38,
+          "win_rate": 70.4,
+          "usage_rate": 18.6
+        }
+      ],
+      "vs_class": [
+        {
+          "class": "エルフ",
+          "games": 18,
+          "wins": 11,
+          "win_rate": 61.1
+        },
+        {
+          "class": "ロイヤル",
+          "games": 63,
+          "wins": 44,
+          "win_rate": 69.8
+        },
+        {
+          "class": "ウィッチ",
+          "games": 54,
+          "wins": 26,
+          "win_rate": 48.1
+        },
+        {
+          "class": "ドラゴン",
+          "games": 32,
+          "wins": 25,
+          "win_rate": 78.1
+        },
+        {
+          "class": "ナイトメア",
+          "games": 50,
           "wins": 27,
-          "win_rate": 67.5
+          "win_rate": 54.0
         },
         {
           "class": "ビショップ",
@@ -350,9 +710,9 @@
         },
         {
           "class": "ネメシス",
-          "games": 41,
-          "wins": 23,
-          "win_rate": 56.1
+          "games": 56,
+          "wins": 31,
+          "win_rate": 55.4
         }
       ],
       "matchup": {
@@ -380,389 +740,71 @@
         },
         "ウィッチ": {
           "エルフ": {
-            "games": 4,
-            "wins": 4,
-            "win_rate": 100.0
-          },
-          "ロイヤル": {
-            "games": 8,
-            "wins": 5,
-            "win_rate": 62.5
-          },
-          "ウィッチ": {
-            "games": 4,
-            "wins": 3,
-            "win_rate": 75.0
-          },
-          "ドラゴン": {
-            "games": 7,
-            "wins": 6,
-            "win_rate": 85.7
-          },
-          "ナイトメア": {
-            "games": 5,
-            "wins": 4,
-            "win_rate": 80.0
-          },
-          "ビショップ": {
             "games": 3,
             "wins": 2,
             "win_rate": 66.7
           },
+          "ロイヤル": {
+            "games": 5,
+            "wins": 4,
+            "win_rate": 80.0
+          },
+          "ウィッチ": {
+            "games": 4,
+            "wins": 1,
+            "win_rate": 25.0
+          },
+          "ドラゴン": {
+            "games": 3,
+            "wins": 3,
+            "win_rate": 100.0
+          },
+          "ナイトメア": {
+            "games": 5,
+            "wins": 3,
+            "win_rate": 60.0
+          },
           "ネメシス": {
+            "games": 9,
+            "wins": 3,
+            "win_rate": 33.3
+          }
+        },
+        "ドラゴン": {
+          "エルフ": {
             "games": 7,
             "wins": 2,
             "win_rate": 28.6
-          }
-        },
-        "ドラゴン": {
-          "エルフ": {
-            "games": 11,
-            "wins": 2,
-            "win_rate": 18.2
           },
           "ロイヤル": {
-            "games": 21,
-            "wins": 13,
-            "win_rate": 61.9
+            "games": 24,
+            "wins": 15,
+            "win_rate": 62.5
           },
           "ウィッチ": {
-            "games": 12,
-            "wins": 5,
-            "win_rate": 41.7
-          },
-          "ドラゴン": {
-            "games": 10,
-            "wins": 8,
-            "win_rate": 80.0
-          },
-          "ナイトメア": {
-            "games": 12,
-            "wins": 7,
-            "win_rate": 58.3
-          },
-          "ビショップ": {
-            "games": 3,
-            "wins": 1,
-            "win_rate": 33.3
-          },
-          "ネメシス": {
-            "games": 8,
-            "wins": 6,
-            "win_rate": 75.0
-          }
-        },
-        "ナイトメア": {
-          "エルフ": {
-            "games": 3,
-            "wins": 3,
-            "win_rate": 100.0
-          },
-          "ロイヤル": {
-            "games": 6,
-            "wins": 3,
-            "win_rate": 50.0
-          },
-          "ウィッチ": {
-            "games": 6,
-            "wins": 2,
-            "win_rate": 33.3
-          },
-          "ドラゴン": {
-            "games": 6,
-            "wins": 6,
-            "win_rate": 100.0
-          },
-          "ナイトメア": {
-            "games": 7,
-            "wins": 6,
-            "win_rate": 85.7
-          },
-          "ビショップ": {
-            "games": 5,
-            "wins": 4,
-            "win_rate": 80.0
-          },
-          "ネメシス": {
-            "games": 8,
-            "wins": 7,
-            "win_rate": 87.5
-          }
-        },
-        "ビショップ": {
-          "エルフ": {
-            "games": 3,
-            "wins": 2,
-            "win_rate": 66.7
-          },
-          "ロイヤル": {
-            "games": 9,
-            "wins": 7,
-            "win_rate": 77.8
-          },
-          "ウィッチ": {
-            "games": 10,
-            "wins": 6,
-            "win_rate": 60.0
-          },
-          "ドラゴン": {
-            "games": 5,
-            "wins": 2,
-            "win_rate": 40.0
-          },
-          "ナイトメア": {
-            "games": 3,
-            "wins": 1,
-            "win_rate": 33.3
-          },
-          "ビショップ": {
-            "games": 5,
-            "wins": 2,
-            "win_rate": 40.0
-          },
-          "ネメシス": {
-            "games": 9,
-            "wins": 5,
-            "win_rate": 55.6
-          }
-        },
-        "ネメシス": {
-          "エルフ": {
-            "games": 2,
-            "wins": 2,
-            "win_rate": 100.0
-          },
-          "ロイヤル": {
-            "games": 7,
-            "wins": 5,
-            "win_rate": 71.4
-          },
-          "ウィッチ": {
-            "games": 5,
-            "wins": 3,
-            "win_rate": 60.0
-          },
-          "ドラゴン": {
-            "games": 1,
-            "wins": 1,
-            "win_rate": 100.0
-          },
-          "ナイトメア": {
-            "games": 12,
+            "games": 22,
             "wins": 9,
-            "win_rate": 75.0
-          },
-          "ビショップ": {
-            "games": 2,
-            "wins": 2,
-            "win_rate": 100.0
-          },
-          "ネメシス": {
-            "games": 7,
-            "wins": 3,
-            "win_rate": 42.9
-          }
-        }
-      },
-      "archetype_meta": [],
-      "range": {
-        "start": "2026-12-22T05:00:00+09:00",
-        "end": "2026-12-29T05:00:00+09:00"
-      },
-      "detail_suppressed": false
-    },
-    "season": {
-      "total_games": 181,
-      "wins": 112,
-      "losses": 69,
-      "win_rate": 61.9,
-      "recorder_count": 6,
-      "by_turn": {},
-      "by_class": [
-        {
-          "class": "エルフ",
-          "games": 0,
-          "wins": 0,
-          "win_rate": null,
-          "usage_rate": 0.0
-        },
-        {
-          "class": "ロイヤル",
-          "games": 6,
-          "wins": 1,
-          "win_rate": 16.7,
-          "usage_rate": 3.3
-        },
-        {
-          "class": "ウィッチ",
-          "games": 18,
-          "wins": 10,
-          "win_rate": 55.6,
-          "usage_rate": 9.9
-        },
-        {
-          "class": "ドラゴン",
-          "games": 47,
-          "wins": 29,
-          "win_rate": 61.7,
-          "usage_rate": 26.0
-        },
-        {
-          "class": "ナイトメア",
-          "games": 34,
-          "wins": 25,
-          "win_rate": 73.5,
-          "usage_rate": 18.8
-        },
-        {
-          "class": "ビショップ",
-          "games": 40,
-          "wins": 22,
-          "win_rate": 55.0,
-          "usage_rate": 22.1
-        },
-        {
-          "class": "ネメシス",
-          "games": 36,
-          "wins": 25,
-          "win_rate": 69.4,
-          "usage_rate": 19.9
-        }
-      ],
-      "vs_class": [
-        {
-          "class": "エルフ",
-          "games": 10,
-          "wins": 7,
-          "win_rate": 70.0
-        },
-        {
-          "class": "ロイヤル",
-          "games": 43,
-          "wins": 29,
-          "win_rate": 67.4
-        },
-        {
-          "class": "ウィッチ",
-          "games": 28,
-          "wins": 14,
-          "win_rate": 50.0
-        },
-        {
-          "class": "ドラゴン",
-          "games": 19,
-          "wins": 14,
-          "win_rate": 73.7
-        },
-        {
-          "class": "ナイトメア",
-          "games": 32,
-          "wins": 19,
-          "win_rate": 59.4
-        },
-        {
-          "class": "ビショップ",
-          "games": 13,
-          "wins": 9,
-          "win_rate": 69.2
-        },
-        {
-          "class": "ネメシス",
-          "games": 36,
-          "wins": 20,
-          "win_rate": 55.6
-        }
-      ],
-      "matchup": {
-        "ロイヤル": {
-          "ロイヤル": {
-            "games": 2,
-            "wins": 1,
-            "win_rate": 50.0
+            "win_rate": 40.9
           },
           "ドラゴン": {
-            "games": 1,
-            "wins": 0,
-            "win_rate": 0.0
-          },
-          "ナイトメア": {
-            "games": 1,
-            "wins": 0,
-            "win_rate": 0.0
-          },
-          "ネメシス": {
-            "games": 2,
-            "wins": 0,
-            "win_rate": 0.0
-          }
-        },
-        "ウィッチ": {
-          "エルフ": {
-            "games": 1,
-            "wins": 1,
-            "win_rate": 100.0
-          },
-          "ロイヤル": {
-            "games": 4,
-            "wins": 3,
-            "win_rate": 75.0
-          },
-          "ウィッチ": {
-            "games": 2,
-            "wins": 1,
-            "win_rate": 50.0
-          },
-          "ドラゴン": {
-            "games": 2,
-            "wins": 2,
-            "win_rate": 100.0
-          },
-          "ナイトメア": {
-            "games": 3,
-            "wins": 2,
-            "win_rate": 66.7
-          },
-          "ネメシス": {
-            "games": 6,
-            "wins": 1,
-            "win_rate": 16.7
-          }
-        },
-        "ドラゴン": {
-          "エルフ": {
-            "games": 3,
-            "wins": 1,
-            "win_rate": 33.3
-          },
-          "ロイヤル": {
             "games": 15,
-            "wins": 10,
-            "win_rate": 66.7
-          },
-          "ウィッチ": {
-            "games": 8,
-            "wins": 3,
-            "win_rate": 37.5
-          },
-          "ドラゴン": {
-            "games": 8,
-            "wins": 7,
-            "win_rate": 87.5
+            "wins": 13,
+            "win_rate": 86.7
           },
           "ナイトメア": {
-            "games": 8,
-            "wins": 3,
-            "win_rate": 37.5
+            "games": 18,
+            "wins": 9,
+            "win_rate": 50.0
           },
           "ビショップ": {
-            "games": 1,
-            "wins": 1,
-            "win_rate": 100.0
+            "games": 3,
+            "wins": 2,
+            "win_rate": 66.7
           },
           "ネメシス": {
-            "games": 4,
-            "wins": 4,
-            "win_rate": 100.0
+            "games": 17,
+            "wins": 10,
+            "win_rate": 58.8
           }
         },
         "ナイトメア": {
@@ -772,24 +814,24 @@
             "win_rate": 100.0
           },
           "ロイヤル": {
-            "games": 6,
-            "wins": 3,
-            "win_rate": 50.0
+            "games": 9,
+            "wins": 6,
+            "win_rate": 66.7
           },
           "ウィッチ": {
-            "games": 4,
-            "wins": 1,
-            "win_rate": 25.0
+            "games": 7,
+            "wins": 2,
+            "win_rate": 28.6
           },
           "ドラゴン": {
-            "games": 3,
-            "wins": 3,
+            "games": 4,
+            "wins": 4,
             "win_rate": 100.0
           },
           "ナイトメア": {
-            "games": 6,
-            "wins": 5,
-            "win_rate": 83.3
+            "games": 8,
+            "wins": 6,
+            "win_rate": 75.0
           },
           "ビショップ": {
             "games": 5,
@@ -797,9 +839,9 @@
             "win_rate": 80.0
           },
           "ネメシス": {
-            "games": 8,
-            "wins": 7,
-            "win_rate": 87.5
+            "games": 9,
+            "wins": 8,
+            "win_rate": 88.9
           }
         },
         "ビショップ": {
@@ -809,85 +851,85 @@
             "win_rate": 50.0
           },
           "ロイヤル": {
-            "games": 9,
-            "wins": 7,
-            "win_rate": 77.8
-          },
-          "ウィッチ": {
-            "games": 9,
-            "wins": 6,
-            "win_rate": 66.7
-          },
-          "ドラゴン": {
-            "games": 4,
-            "wins": 1,
-            "win_rate": 25.0
-          },
-          "ナイトメア": {
-            "games": 2,
-            "wins": 0,
-            "win_rate": 0.0
-          },
-          "ビショップ": {
-            "games": 5,
-            "wins": 2,
-            "win_rate": 40.0
-          },
-          "ネメシス": {
-            "games": 9,
-            "wins": 5,
-            "win_rate": 55.6
-          }
-        },
-        "ネメシス": {
-          "エルフ": {
-            "games": 2,
-            "wins": 2,
-            "win_rate": 100.0
-          },
-          "ロイヤル": {
-            "games": 7,
-            "wins": 5,
-            "win_rate": 71.4
-          },
-          "ウィッチ": {
-            "games": 5,
-            "wins": 3,
-            "win_rate": 60.0
-          },
-          "ドラゴン": {
-            "games": 1,
-            "wins": 1,
-            "win_rate": 100.0
-          },
-          "ナイトメア": {
             "games": 12,
             "wins": 9,
             "win_rate": 75.0
           },
-          "ビショップ": {
-            "games": 2,
-            "wins": 2,
-            "win_rate": 100.0
+          "ウィッチ": {
+            "games": 11,
+            "wins": 7,
+            "win_rate": 63.6
           },
-          "ネメシス": {
+          "ドラゴン": {
+            "games": 5,
+            "wins": 2,
+            "win_rate": 40.0
+          },
+          "ナイトメア": {
+            "games": 4,
+            "wins": 0,
+            "win_rate": 0.0
+          },
+          "ビショップ": {
             "games": 7,
             "wins": 3,
             "win_rate": 42.9
+          },
+          "ネメシス": {
+            "games": 11,
+            "wins": 6,
+            "win_rate": 54.5
+          }
+        },
+        "ネメシス": {
+          "エルフ": {
+            "games": 4,
+            "wins": 4,
+            "win_rate": 100.0
+          },
+          "ロイヤル": {
+            "games": 11,
+            "wins": 9,
+            "win_rate": 81.8
+          },
+          "ウィッチ": {
+            "games": 10,
+            "wins": 7,
+            "win_rate": 70.0
+          },
+          "ドラゴン": {
+            "games": 4,
+            "wins": 3,
+            "win_rate": 75.0
+          },
+          "ナイトメア": {
+            "games": 14,
+            "wins": 9,
+            "win_rate": 64.3
+          },
+          "ビショップ": {
+            "games": 3,
+            "wins": 2,
+            "win_rate": 66.7
+          },
+          "ネメシス": {
+            "games": 8,
+            "wins": 4,
+            "win_rate": 50.0
           }
         }
       },
       "archetype_meta": [],
       "range": {
         "start": "2026-12-24T17:00:00+09:00",
-        "end": "2026-12-29T05:00:00+09:00"
+        "end": "2026-12-30T05:00:00+09:00"
       },
       "detail_suppressed": false
     },
     "all": {
-      "total_games": 16887,
-      "wins": 9722,
-      "losses": 7165,
+      "total_games": 16997,
+      "wins": 9785,
+      "losses": 7212,
       "win_rate": 57.6,
       "recorder_count": 28,
       "by_turn": {
@@ -908,92 +950,92 @@
           "games": 2284,
           "wins": 1342,
           "win_rate": 58.8,
-          "usage_rate": 13.5
+          "usage_rate": 13.4
         },
         {
           "class": "ロイヤル",
           "games": 1384,
           "wins": 788,
           "win_rate": 56.9,
-          "usage_rate": 8.2
+          "usage_rate": 8.1
         },
         {
           "class": "ウィッチ",
-          "games": 4002,
-          "wins": 2251,
+          "games": 4013,
+          "wins": 2257,
           "win_rate": 56.2,
-          "usage_rate": 23.7
+          "usage_rate": 23.6
         },
         {
           "class": "ドラゴン",
-          "games": 3071,
-          "wins": 1835,
-          "win_rate": 59.8,
-          "usage_rate": 18.2
+          "games": 3130,
+          "wins": 1866,
+          "win_rate": 59.6,
+          "usage_rate": 18.4
         },
         {
           "class": "ナイトメア",
-          "games": 2010,
-          "wins": 1186,
-          "win_rate": 59.0,
+          "games": 2020,
+          "wins": 1193,
+          "win_rate": 59.1,
           "usage_rate": 11.9
         },
         {
           "class": "ビショップ",
-          "games": 2012,
-          "wins": 1110,
-          "win_rate": 55.2,
+          "games": 2024,
+          "wins": 1116,
+          "win_rate": 55.1,
           "usage_rate": 11.9
         },
         {
           "class": "ネメシス",
-          "games": 2124,
-          "wins": 1210,
-          "win_rate": 57.0,
+          "games": 2142,
+          "wins": 1223,
+          "win_rate": 57.1,
           "usage_rate": 12.6
         }
       ],
       "vs_class": [
         {
           "class": "エルフ",
-          "games": 2028,
-          "wins": 1136,
+          "games": 2036,
+          "wins": 1140,
           "win_rate": 56.0
         },
         {
           "class": "ロイヤル",
-          "games": 2732,
-          "wins": 1547,
-          "win_rate": 56.6
+          "games": 2752,
+          "wins": 1562,
+          "win_rate": 56.8
         },
         {
           "class": "ウィッチ",
-          "games": 2672,
-          "wins": 1558,
-          "win_rate": 58.3
+          "games": 2698,
+          "wins": 1570,
+          "win_rate": 58.2
         },
         {
           "class": "ドラゴン",
-          "games": 2813,
-          "wins": 1677,
-          "win_rate": 59.6
+          "games": 2826,
+          "wins": 1688,
+          "win_rate": 59.7
         },
         {
           "class": "ナイトメア",
-          "games": 2465,
-          "wins": 1403,
-          "win_rate": 56.9
+          "games": 2483,
+          "wins": 1411,
+          "win_rate": 56.8
         },
         {
           "class": "ビショップ",
-          "games": 2074,
-          "wins": 1262,
+          "games": 2079,
+          "wins": 1264,
           "win_rate": 60.8
         },
         {
           "class": "ネメシス",
-          "games": 2103,
-          "wins": 1139,
+          "games": 2123,
+          "wins": 1150,
           "win_rate": 54.2
         }
       ],
@@ -1074,28 +1116,28 @@
         },
         "ウィッチ": {
           "エルフ": {
-            "games": 573,
-            "wins": 308,
-            "win_rate": 53.8
+            "games": 575,
+            "wins": 309,
+            "win_rate": 53.7
           },
           "ロイヤル": {
-            "games": 644,
-            "wins": 363,
+            "games": 645,
+            "wins": 364,
             "win_rate": 56.4
           },
           "ウィッチ": {
-            "games": 585,
+            "games": 587,
             "wins": 318,
-            "win_rate": 54.4
+            "win_rate": 54.2
           },
           "ドラゴン": {
-            "games": 671,
-            "wins": 392,
-            "win_rate": 58.4
+            "games": 672,
+            "wins": 393,
+            "win_rate": 58.5
           },
           "ナイトメア": {
-            "games": 538,
-            "wins": 270,
+            "games": 540,
+            "wins": 271,
             "win_rate": 50.2
           },
           "ビショップ": {
@@ -1104,46 +1146,46 @@
             "win_rate": 64.4
           },
           "ネメシス": {
-            "games": 536,
-            "wins": 307,
+            "games": 539,
+            "wins": 309,
             "win_rate": 57.3
           }
         },
         "ドラゴン": {
           "エルフ": {
-            "games": 336,
-            "wins": 165,
-            "win_rate": 49.1
+            "games": 340,
+            "wins": 166,
+            "win_rate": 48.8
           },
           "ロイヤル": {
-            "games": 560,
-            "wins": 320,
+            "games": 569,
+            "wins": 325,
             "win_rate": 57.1
           },
           "ウィッチ": {
-            "games": 499,
-            "wins": 312,
-            "win_rate": 62.5
+            "games": 513,
+            "wins": 318,
+            "win_rate": 62.0
           },
           "ドラゴン": {
-            "games": 475,
-            "wins": 306,
-            "win_rate": 64.4
+            "games": 482,
+            "wins": 312,
+            "win_rate": 64.7
           },
           "ナイトメア": {
-            "games": 464,
-            "wins": 284,
+            "games": 474,
+            "wins": 290,
             "win_rate": 61.2
           },
           "ビショップ": {
-            "games": 340,
-            "wins": 226,
-            "win_rate": 66.5
+            "games": 342,
+            "wins": 227,
+            "win_rate": 66.4
           },
           "ネメシス": {
-            "games": 397,
-            "wins": 222,
-            "win_rate": 55.9
+            "games": 410,
+            "wins": 228,
+            "win_rate": 55.6
           }
         },
         "ナイトメア": {
@@ -1153,24 +1195,24 @@
             "win_rate": 63.2
           },
           "ロイヤル": {
-            "games": 305,
-            "wins": 182,
-            "win_rate": 59.7
+            "games": 308,
+            "wins": 185,
+            "win_rate": 60.1
           },
           "ウィッチ": {
-            "games": 349,
-            "wins": 225,
-            "win_rate": 64.5
+            "games": 352,
+            "wins": 226,
+            "win_rate": 64.2
           },
           "ドラゴン": {
-            "games": 305,
-            "wins": 182,
-            "win_rate": 59.7
+            "games": 306,
+            "wins": 183,
+            "win_rate": 59.8
           },
           "ナイトメア": {
-            "games": 304,
-            "wins": 182,
-            "win_rate": 59.9
+            "games": 306,
+            "wins": 183,
+            "win_rate": 59.8
           },
           "ビショップ": {
             "games": 292,
@@ -1178,9 +1220,9 @@
             "win_rate": 52.7
           },
           "ネメシス": {
-            "games": 232,
-            "wins": 120,
-            "win_rate": 51.7
+            "games": 233,
+            "wins": 121,
+            "win_rate": 51.9
           }
         },
         "ビショップ": {
@@ -1190,104 +1232,96 @@
             "win_rate": 53.0
           },
           "ロイヤル": {
-            "games": 267,
-            "wins": 148,
-            "win_rate": 55.4
+            "games": 270,
+            "wins": 150,
+            "win_rate": 55.6
           },
           "ウィッチ": {
-            "games": 329,
-            "wins": 177,
+            "games": 331,
+            "wins": 178,
             "win_rate": 53.8
           },
           "ドラゴン": {
-            "games": 333,
-            "wins": 170,
-            "win_rate": 51.1
+            "games": 334,
+            "wins": 171,
+            "win_rate": 51.2
           },
           "ナイトメア": {
-            "games": 336,
+            "games": 338,
             "wins": 215,
-            "win_rate": 64.0
+            "win_rate": 63.6
           },
           "ビショップ": {
-            "games": 326,
-            "wins": 183,
+            "games": 328,
+            "wins": 184,
             "win_rate": 56.1
           },
           "ネメシス": {
-            "games": 206,
-            "wins": 103,
+            "games": 208,
+            "wins": 104,
             "win_rate": 50.0
           }
         },
         "ネメシス": {
           "エルフ": {
-            "games": 207,
-            "wins": 129,
-            "win_rate": 62.3
+            "games": 209,
+            "wins": 131,
+            "win_rate": 62.7
           },
           "ロイヤル": {
-            "games": 385,
-            "wins": 210,
-            "win_rate": 54.5
+            "games": 389,
+            "wins": 214,
+            "win_rate": 55.0
           },
           "ウィッチ": {
-            "games": 359,
-            "wins": 217,
-            "win_rate": 60.4
+            "games": 364,
+            "wins": 221,
+            "win_rate": 60.7
           },
           "ドラゴン": {
-            "games": 366,
-            "wins": 209,
-            "win_rate": 57.1
+            "games": 369,
+            "wins": 211,
+            "win_rate": 57.2
           },
           "ナイトメア": {
-            "games": 254,
+            "games": 256,
             "wins": 141,
-            "win_rate": 55.5
+            "win_rate": 55.1
           },
           "ビショップ": {
-            "games": 231,
+            "games": 232,
             "wins": 142,
-            "win_rate": 61.5
+            "win_rate": 61.2
           },
           "ネメシス": {
-            "games": 322,
-            "wins": 162,
-            "win_rate": 50.3
+            "games": 323,
+            "wins": 163,
+            "win_rate": 50.5
           }
         }
       },
       "archetype_meta": [
         {
+          "label": "兎ビショップ",
+          "games": 6,
+          "wins": 5,
+          "win_rate": 83.3
+        },
+        {
           "label": "証拠ロイヤル",
           "games": 6,
           "wins": 2,
           "win_rate": 33.3
-        },
-        {
-          "label": "兎ビショップ",
-          "games": 5,
-          "wins": 4,
-          "win_rate": 80.0
         }
       ],
       "range": {
         "start": null,
-        "end": "2026-12-29T05:00:00+09:00"
+        "end": "2026-12-30T05:00:00+09:00"
       },
       "detail_suppressed": false
     }
   },
   "daily": [
-    {
-      "date": "2026-11-29",
-      "games": 96,
-      "wins": 56,
-      "win_rate": 58.3,
-      "recorder_count": 4,
-      "detail_suppressed": false
-    },
     {
       "date": "2026-11-30",
       "games": 33,
@@ -1498,22 +1532,30 @@
     },
     {
       "date": "2026-12-26",
-      "games": 81,
-      "wins": 48,
-      "win_rate": 59.3,
+      "games": 86,
+      "wins": 50,
+      "win_rate": 58.1,
       "recorder_count": 5,
       "detail_suppressed": false
     },
     {
       "date": "2026-12-27",
-      "games": null,
-      "wins": null,
-      "win_rate": null,
-      "recorder_count": 1,
-      "detail_suppressed": true
+      "games": 42,
+      "wins": 28,
+      "win_rate": 66.7,
+      "recorder_count": 6,
+      "detail_suppressed": false
     },
     {
       "date": "2026-12-28",
+      "games": 67,
+      "wins": 36,
+      "win_rate": 53.7,
+      "recorder_count": 5,
+      "detail_suppressed": false
+    },
+    {
+      "date": "2026-12-29",
       "games": 0,
       "wins": 0,
       "win_rate": null,
